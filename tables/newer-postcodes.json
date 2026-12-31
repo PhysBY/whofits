@@ -1,0 +1,8 @@
+{
+  "GH": {"pattern": "[A-Z][A-Z0-9]-\\d{3,4}(?:-\\d{4})?", "examples": ["GT-372", "GA-183-8164"], "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/ghaEn.pdf"},
+  "LC": {"pattern": "LC\\d{2} {1,2}\\d{3}", "examples": ["LC04 101", "LC10 101"], "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/lcaEn.pdf"},
+  "MW": {"pattern": "\\d{6}", "examples": ["102010", "309070"], "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/mwiEn.pdf"},
+  "PS": {"pattern": "P\\d{7}", "examples": ["P6100154"], "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/pseEn.pdf"},
+  "TT": {"pattern": "\\d{6}", "examples": ["500234", "350462"], "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/ttoEn.pdf"},
+  "WS": {"pattern": "WS\\d{4}", "examples": ["WS1190"], "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/wsmEn.pdf"}
+}

@@ -26,6 +26,8 @@ for (const file of readdirSync(addressFolder)) {
   if (/^[a-z]{2}\.json$/i.test(file)) address[code] = JSON.parse(readFileSync(join(addressFolder, file), 'utf8'))[code]
 }
 const standard = address.ZZ
+// Codes that Google's table doesn't have yet, each one read off the address sheet of the postal union.
+const newer = JSON.parse(readFileSync(new URL('../tables/newer-postcodes.json', import.meta.url), 'utf8'))
 const tokens = { N: 'name', O: 'organization', A: 'street-address', D: 'address-level3', C: 'address-level2', S: 'address-level1', Z: 'postal-code' }
 
 const slug = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, 'and').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
@@ -49,7 +51,7 @@ for (const code of Object.keys(address).sort()) {
     // Without an example, write one down from the pattern: \d{4} becomes 0000.
     if (!examples.length) examples.push(own.zip.replace(/\\d\{(\d+)\}/g, (_, times) => '0'.repeat(times)).replace(/\\d/g, '0').replace(/[()?:]/g, ''))
     place.postcode = { pattern: own.zip, examples }
-  }
+  } else if (newer[code]) place.postcode = newer[code]
   try {
     place.phone = { code: '+' + getCountryCallingCode(code) }
     if (examples[code]) {

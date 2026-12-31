@@ -8,7 +8,9 @@ tables/places.json is made by scripts/tables.js from three published tables:
   https://github.com/google/libphonenumber
 - Names of places and languages: Unicode CLDR, Unicode License v3.
   https://cldr.unicode.org
-We changed the format, and left out what WhoFits doesn't use.
+We changed the format, and left out what WhoFits doesn't use. The postal codes in
+tables/newer-postcodes.json aren't in Google's table. We read them off the address sheets of the
+Universal Postal Union, and each one has its link.
 
 site/fonts: Barlow and Barlow Condensed by The Barlow Project Authors, SIL Open Font License 1.1.
 See site/fonts/LICENSE.txt.
