@@ -6,16 +6,21 @@ import { tmpdir } from 'node:os'
 import { join, dirname } from 'node:path'
 import { root, loadPeople, loadPlaces, loadMistakes } from '../lib/load.js'
 import { everybody, people, tryForm } from '../index.js'
+import { FEW, few } from './few.js'
 
 const folder = mkdtempSync(join(tmpdir(), 'whofits-'))
 test.after(() => rmSync(folder, { recursive: true, force: true }))
-const run = (args, options = {}) => spawnSync(process.execPath, [join(options.from ?? root, 'bin', 'whofits.js'), ...args], { encoding: 'utf8', cwd: folder, env: { ...process.env, NO_COLOR: '1' }, ...options })
+
+// A copy of the tool with a few people in it. New people and places never change what these tests see.
+const copy = join(folder, 'copy')
+for (const part of ['bin', 'lib', 'mistakes', 'tables', 'package.json', 'places/is.json', 'places/kr.json', ...FEW.map((id) => `people/${id}.json`)]) cpSync(join(root, part), join(copy, part), { recursive: true })
+const run = (args, options = {}) => spawnSync(process.execPath, [join(options.from ?? copy, 'bin', 'whofits.js'), ...args], { encoding: 'utf8', cwd: folder, env: { ...process.env, NO_COLOR: '1' }, ...options })
 
 test('tries a file, and ends with an error when somebody is turned away', () => {
   writeFileSync(join(folder, 'form.html'), '<label>Last name <input autocomplete="family-name" required></label>')
   const { stdout, status } = run(['form.html'])
   assert.equal(status, 1)
-  assert.match(stdout, /turns away 2 of \d+ people/)
+  assert.match(stdout, /turns away 1 of 7 people/)
   assert.match(stdout, /Suryani, Indonesia\n {2}Last name: must be filled in/)
   const all = run(['-'], { input: '<input autocomplete="name" required>' })
   assert.equal(all.status, 0)
@@ -32,20 +37,18 @@ test('says so when it does not understand a form', () => {
 
 test('the other commands work', () => {
   assert.match(run([]).stdout, /shows who your sign-up form turns away/)
-  assert.match(run(['rule', 'postal-code', '\\d{5}', '--only', 'is,de']).stdout, /1 of 2/)
+  assert.match(run(['rule', 'postal-code', '\\d{5}', '--only', 'is,us']).stdout, /1 of 2/)
   assert.match(run(['place', 'south korea']).stdout, /우편번호/)
   assert.match(run(['place', 'no']).stdout, /Nobody from Norway/)
   assert.match(run(['people', 'japan']).stdout, /小林 陽 様/)
   assert.match(run(['mistakes']).stdout, /last-name-required/)
-  assert.equal(JSON.parse(run(['people', '--json']).stdout).length, people.length)
-  assert.equal(JSON.parse(run(['-', '--json'], { input: '<input autocomplete="family-name" required>' }).stdout).turnedAway.length, 2)
-  assert.equal(run(['check']).status, 0)
+  assert.equal(JSON.parse(run(['people', '--json']).stdout).length, FEW.length)
+  assert.equal(JSON.parse(run(['-', '--json'], { input: '<input autocomplete="family-name" required>' }).stdout).turnedAway.length, 1)
+  assert.equal(run(['check'], { from: root }).status, 0)
 })
 
 test('somebody new can start, check and finish a file', () => {
-  const copy = join(folder, 'copy')
-  for (const part of ['bin', 'lib', 'people', 'places', 'mistakes', 'tables', 'package.json']) cpSync(join(root, part), join(copy, part), { recursive: true })
-  const at = { from: copy, cwd: copy }
+  const at = { cwd: copy }
   assert.equal(run(['new', 'person', 'norway', 'oyvind-as'], at).status, 0)
   const path = join(copy, 'people', 'no', 'oyvind-as.json')
   const first = run(['check', join('people', 'no', 'oyvind-as.json')], at)
@@ -70,8 +73,8 @@ test('your own code can meet everybody', async () => {
   const turnedAway = await everybody((person, type) => {
     if (!type('family-name')) throw new Error('no last name')
     return type('family-name').length > 1
-  })
-  assert.deepEqual(turnedAway.map(({ person, error }) => [person.id, error?.message]), [['id/suryani', 'no last name'], ['in/s-karthikeyan', undefined], ['kr/o-jiho', undefined], ['mm/khin-thida-win', 'no last name']])
+  }, few)
+  assert.deepEqual(turnedAway.map(({ person, error }) => [person.id, error?.message]), [['id/suryani', 'no last name'], ['in/s-karthikeyan', undefined], ['kr/o-jiho', undefined]])
   assert.equal(tryForm('<input autocomplete="name" required>').turnedAway.length, 0)
 })
 

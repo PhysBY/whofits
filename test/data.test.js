@@ -7,6 +7,7 @@ import { checkPerson, checkPlace, checkMistake, safePhone } from '../lib/check.j
 import { parseJson } from '../lib/json.js'
 import { meet } from '../lib/try.js'
 import { computerWrites, postcodeFits } from '../lib/places.js'
+import { few } from './few.js'
 
 const people = loadPeople()
 const places = loadPlaces()
@@ -42,6 +43,8 @@ test('all places have what their page needs', () => {
   }
 })
 
+// The rest works with a few people and with the plain tables, so that it doesn't change when somebody adds a file.
+const plain = { people: few, places: loadPlaces(join(root, 'test')), mistakes, fictionPhones }
 const good = () => read('people/is/thorunn-bjornsdottir.json')
 const say = (change, id = 'is/somebody-new') => {
   const person = good()
@@ -49,7 +52,7 @@ const say = (change, id = 'is/somebody-new') => {
   person.about = 'Her last name says that her father is called Jón. It is not the name of a family, and nobody would call her by it.'
   person.parts = { 'given-name': 'Ásdís', 'family-name': 'Jónsdóttir' }
   change?.(person)
-  return fixes(checkPerson(id, person, context)).join('\n')
+  return fixes(checkPerson(id, person, plain)).join('\n')
 }
 
 test('a new person like the ones we have is fine', () => assert.equal(say(), ''))
@@ -59,7 +62,7 @@ test('the check says what to change', () => {
   assert.match(say(null, 'is/Somebody'), /small letters/)
   assert.match(say((p) => { p.nmae = 'x' }), /Did you mean "name"/)
   assert.match(say((p) => { p.parts['family-name'] = 'Jonsdottir' }), /isn't in the full name/)
-  assert.match(say((p) => { p.address['postal-code'] = '22000' }), /Postal codes in Iceland look like 220/)
+  assert.match(say((p) => { p.address['postal-code'] = '22000' }), /Postal codes in Iceland look like \d+/)
   assert.match(say((p) => { p.trips = { 'last-name-required': 'This is wrong because it is.' } }), /doesn't stop this person/)
   assert.match(say((p) => { p.trips = { 'last-name-requird': 'This is wrong because it is.' } }), /Did you mean "last-name-required"/)
   assert.match(say((p) => { p.trips = {} }), /Pick at least one mistake/)
@@ -96,15 +99,15 @@ test('the example number of every place can be used', () => {
 test('nothing makes the check fall over', () => {
   const odd = [null, 1, 'x', [], {}, { name: 5, parts: [], call: 1, envelope: {}, address: 'x', phone: 7, born: [], trips: 3, by: 'me', sources: 'x', locals: 1, own: 2, about: {} }, { name: {}, latin: [], parts: { 'given-name': 7 }, born: { date: 5 } }]
   for (const value of odd) {
-    assert.ok(checkPerson('is/x', value, context).length)
-    assert.ok(checkPlace('is', value, context).length)
-    assert.ok(checkMistake('some-thing', value, context).length)
+    assert.ok(checkPerson('is/x', value, plain).length)
+    assert.ok(checkPlace('is', value, plain).length)
+    assert.ok(checkMistake('some-thing', value, plain).length)
   }
   for (const key of Object.keys(good())) for (const value of odd) say((p) => { p[key] = value })
 })
 
 test('a place needs sources', () => {
-  const place = (told) => fixes(checkPlace('no', { by: ['octocat'], locals: [], ...told }, context)).join('\n')
+  const place = (told) => fixes(checkPlace('no', { by: ['octocat'], locals: [], ...told }, plain)).join('\n')
   const fact = (source) => ({ say: 'This is a fact that is long enough.', source })
   assert.equal(place({ names: [fact('https://a.no'), fact('https://a.no')], addresses: [fact('https://a.no'), fact('https://a.no')] }), '')
   assert.match(place({ names: [fact('https://a.no')] }), /1 point so far/)
@@ -116,7 +119,7 @@ test('a place needs sources', () => {
 
 test('a mistake has to stop somebody, but not everybody', () => {
   const base = { title: 'x', says: 'x', why: 'x', instead: 'x', fix: '<input autocomplete="name">', sources: ['https://a.no'], by: ['octocat'] }
-  const check = (more) => fixes(checkMistake('some-thing', { ...base, ...more }, context)).join('\n')
+  const check = (more) => fixes(checkMistake('some-thing', { ...base, ...more }, plain)).join('\n')
   assert.match(check({ form: '<input autocomplete="name">' }), /Nobody runs into this/)
   assert.match(check({ form: '<input autocomplete="name" pattern="x">' }), /stops everybody/)
   assert.match(check({ form: '<input name="q">' }), /can't see a field/)

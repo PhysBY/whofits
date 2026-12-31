@@ -1,4 +1,4 @@
-import { meet } from '../lib/try.js'
+import { meet, tryForm } from '../lib/try.js'
 import { computerWrites } from '../lib/places.js'
 
 const REPO = 'https://github.com/matrixlolz/whofits'
@@ -71,6 +71,7 @@ ${stamp(places[person.place])}${big ? '' : `<strong>${esc(shown(person))}</stron
     const problem = met.get(person.id).find(({ mistake }) => first.includes(mistake.id))
     return { person, why: problem && `${problem.mistake.says.replace(/^\((.*)\)$/, '$1')}` }
   })
+  const sample = tryForm('<label>Last name <input autocomplete="family-name" required minlength="2"></label>', people).turnedAway
   page('', {
     title: 'WhoFits: who can\'t sign up to your app?',
     description: `Test your sign-up form with ${people.length} realistic people from ${new Set(people.map((person) => person.place)).size} countries. See whose name, address or phone number it refuses, and how to fix it. Free and open source.`,
@@ -98,14 +99,9 @@ ${album(up)}
 <p><a href="${REPO}#readme">Read how to set it up</a></p></div>
 <pre><code>$ npx github:matrixlolz/whofits signup.html
 
-This form turns away 3 of ${people.length} people.
+This form turns away ${sample.length} of ${people.length} people.
 
-Suryani, Indonesia
-  Last name: must be filled in, but there is nothing to type
-O Jiho (오지호), South Korea
-  Last name: wants at least 2 characters ("O")
-S. Karthikeyan, India
-  Last name: wants at least 2 characters ("S")</code></pre>
+${sample.slice(0, 4).map(({ person, problems }) => esc(`${shown(person)}, ${person.placeName}\n  Last name: ${problems[0].value === null ? 'must be filled in, but there is nothing to type' : `${problems[0].what} ("${problems[0].value}")`}`)).join('\n')}</code></pre>
 </div></section>
 <section class="band"><div class="in stack"><h2>Made by</h2><p>${list(makers.map(profile))}. Everybody whose work is merged is named here and on the pages they wrote.</p></div></section>`
   })

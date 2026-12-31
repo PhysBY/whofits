@@ -9,13 +9,15 @@
 ```
 $ npx github:matrixlolz/whofits signup.html
 
-This form turns away 3 of 23 people.
+This form turns away 4 of 23 people.
 
-Khin Thida Win (ခင်သီတာဝင်း), Myanmar
+Suryani, Indonesia
   Last name: must be filled in, but there is nothing to type
+S. Karthikeyan, India
+  Last name: wants at least 2 characters ("S")
 O Jiho (오지호), South Korea
   Last name: wants at least 2 characters ("O")
-Suryani, Indonesia
+Khin Thida Win (ခင်သီတာဝင်း), Myanmar
   Last name: must be filled in, but there is nothing to type
 ```
 

@@ -3,9 +3,8 @@ import assert from 'node:assert/strict'
 import { readForm } from '../lib/form.js'
 import { tryForm, refuse, broken } from '../lib/try.js'
 import { ways, atHome } from '../lib/fill.js'
-import { loadPeople } from '../lib/load.js'
+import { few as people } from './few.js'
 
-const people = loadPeople()
 const someone = (id) => people.find((person) => person.id === id)
 const tokens = (html) => readForm(html).map((field) => field.token)
 
