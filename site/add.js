@@ -165,6 +165,16 @@ function envelope (data, place) {
   return letter
 }
 
+// The check talks about the file. Here people look at boxes, so say it in their words.
+function forBoxes (note) {
+  const text = note.text
+    .replace(/^Pick at least one mistake .*/s, 'Tick at least one mistake under “What do forms get wrong?”, and say in a sentence why it is wrong.')
+    .replace(/^We tried all the mistakes\. .*/s, 'More mistakes stop this person. They show up on the page by themselves, and you can tick them too if you have something to say about them.')
+    .replace(/If you live there or grew up there, put your GitHub name in "locals" too\./, 'If you live there or grew up there, tick the last box.')
+    .replace(/^Say in a sentence why "([a-z-]+)" is/, (_, id) => `Say in a sentence why “${mistakes.find((mistake) => mistake.id === id)?.title ?? id}” is`)
+  return { ...note, text }
+}
+
 function show () {
   const data = kind.build()
   const place = places[get('place')]
@@ -181,7 +191,7 @@ function show () {
   if (what === 'person') side.append(envelope(data, place))
   side.append(make('h2', {}, empty.length ? 'Fill it in, and look here' : fixes.length ? `${fixes.length} ${fixes.length === 1 ? 'thing' : 'things'} left to do` : 'Ready to send'))
   const shownNotes = [...fixes.slice(0, 6), ...(fixes.length ? [] : notes)]
-  side.append(make('ul', { className: 'checks' }, ...(shownNotes.length ? shownNotes : [{ level: 'good', text: 'Everything fits.' }]).map((note) => make('li', { className: note.level }, note.text))))
+  side.append(make('ul', { className: 'checks' }, ...(shownNotes.length ? shownNotes : [{ level: 'good', text: 'Everything fits.' }]).map((note) => make('li', { className: note.level }, forBoxes(note).text))))
   if (!fixes.length) {
     const path = kind.path(data)
     const link = `${REPO}/new/main?filename=${encodeURIComponent(path)}&value=${encodeURIComponent(text)}`
