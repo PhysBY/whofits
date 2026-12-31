@@ -1,0 +1,9 @@
+name: A form turned me away
+description: Tell us about a form or a program that got your name, address, phone number or birthday wrong.
+labels: [mistake]
+body:
+  - type: textarea
+    attributes: { label: What happened?, description: What did you type, and what did it say? Please don't write your real address or phone number here. Change them a little. }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Where do you live? }

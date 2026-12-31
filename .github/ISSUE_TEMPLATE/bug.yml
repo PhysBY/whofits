@@ -1,0 +1,9 @@
+name: The tool or the website doesn't work
+labels: [bug]
+description: A command fails, a form isn't understood or a page looks broken.
+body:
+  - type: textarea
+    attributes: { label: What happened?, description: Add the command or the piece of HTML if you can. }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Where?, placeholder: Firefox on Android, or Node 22 on Windows }

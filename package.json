@@ -1,0 +1,19 @@
+{
+  "name": "whofits",
+  "version": "0.1.0",
+  "description": "Find out who your sign-up form turns away. Realistic people from around the world, with names, addresses, phone numbers and dates written the way they write them at home.",
+  "type": "module",
+  "license": "MIT",
+  "author": "matrixlolz",
+  "repository": "github:matrixlolz/whofits",
+  "homepage": "https://matrixlolz.github.io/whofits/",
+  "bin": { "whofits": "bin/whofits.js" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "check": "node bin/whofits.js check",
+    "test": "node --test test/*.test.js",
+    "site": "node scripts/build-site.js"
+  },
+  "keywords": ["i18n", "internationalization", "localization", "forms", "form-validation", "test-data", "personas", "names", "addresses", "phone-numbers", "postal-codes", "accessibility", "claude-code"]
+}

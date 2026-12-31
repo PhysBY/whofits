@@ -1,0 +1,8 @@
+{
+  "name": "whofits",
+  "owner": { "name": "matrixlolz", "url": "https://github.com/matrixlolz" },
+  "metadata": { "description": "Find out who a sign-up form turns away." },
+  "plugins": [
+    { "name": "whofits", "source": "./", "description": "Try forms, greetings, lists and dates with people from around the world before you ship them.", "category": "testing" }
+  ]
+}

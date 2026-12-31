@@ -1,0 +1,44 @@
+{
+  "names": [
+    {
+      "say": "A full name is a chain: the person's own name, the father's name, sometimes the grandfather's, then the tribe or family, often with Al in front.",
+      "source": "https://commisceo-global.com/blog/how-should-i-address-people-in-the-middle-east"
+    },
+    {
+      "say": "Names like Abdulrahman are one name. Abdul alone is not a name, so never shorten it to that.",
+      "source": "https://en.wikipedia.org/wiki/Arabic_name"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "There are no postal codes. Post goes to a PO box and not to the door.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/areEn.pdf"
+    },
+    {
+      "say": "The government's own forms ask for the emirate first, then the city, the area, the street and the building, and leave room for a landmark.",
+      "source": "https://designsystem.gov.ae/docs/patterns/address"
+    },
+    {
+      "say": "Makani is a number that points to one entrance of a building. It is used in Dubai and some other emirates, and it should never be required.",
+      "source": "https://designsystem.gov.ae/docs/patterns/address"
+    }
+  ],
+  "dates": [
+    {
+      "say": "Numbers-only dates put the day first.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": null,
+  "region": {
+    "called": "Emirate",
+    "needed": false
+  },
+  "written": {
+    "date": "31/12/2026"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

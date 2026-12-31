@@ -1,0 +1,53 @@
+{
+  "names": [
+    {
+      "say": "The small words in a last name (van, de, van der) start small after a first name or an initial: Jan van den Berg. Without them the first gets a capital: meneer Van den Berg.",
+      "source": "https://en.wikipedia.org/wiki/Dutch_name"
+    },
+    {
+      "say": "Lists skip the small words. Van den Berg stands under B. In Belgium the same name stands under V.",
+      "source": "https://en.wikipedia.org/wiki/Dutch_name"
+    },
+    {
+      "say": "Many people have two or three first names, and are called by a short one that isn't in the passport.",
+      "source": "https://en.wikipedia.org/wiki/Dutch_name"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "The number comes after the street and can have an addition: Drieslag 5-1.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/nldEn.pdf"
+    },
+    {
+      "say": "The code is four digits, a space and two capital letters, in front of the town: 6832 AM ARNHEM.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/nldEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first, with dashes: 31-12-2026.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "Postcode",
+    "examples": [
+      "6832 AM",
+      "1052 MA"
+    ]
+  },
+  "region": {
+    "called": "Provincie",
+    "needed": false
+  },
+  "written": {
+    "date": "31-12-2026",
+    "time": "13:45",
+    "number": "1.234.567,89",
+    "money": "€ 25,90"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

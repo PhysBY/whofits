@@ -1,0 +1,56 @@
+{
+  "names": [
+    {
+      "say": "Everybody has two last names, one from each parent. The parents choose the order.",
+      "source": "https://en.wikipedia.org/wiki/Spanish_naming_customs"
+    },
+    {
+      "say": "María José and José María are single first names. The second word is not a middle name.",
+      "source": "https://en.wikipedia.org/wiki/Spanish_naming_customs"
+    },
+    {
+      "say": "Polite letters use the first of the two last names: señora Ortega for María José Ortega Núñez.",
+      "source": "https://en.wikipedia.org/wiki/Spanish_naming_customs"
+    },
+    {
+      "say": "Women keep their names when they marry.",
+      "source": "https://en.wikipedia.org/wiki/Spanish_naming_customs"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "After the street come the number, the staircase, the floor and the door: Plaza de las Descalzas 27, Esc 2, 3º, C.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/espEn.pdf"
+    },
+    {
+      "say": "The code stands in front of the town.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/espEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first: 31/12/2026.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "Código postal",
+    "examples": [
+      "45012",
+      "28039"
+    ]
+  },
+  "region": {
+    "called": "Provincia"
+  },
+  "written": {
+    "date": "31/12/2026",
+    "time": "13:45",
+    "number": "1.234.567,89",
+    "money": "25,90 €"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

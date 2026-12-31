@@ -1,0 +1,51 @@
+{
+  "names": [
+    {
+      "say": "Everybody has two last names, one from each parent. A form that takes only one cuts the name in half.",
+      "source": "https://en.wikipedia.org/wiki/Spanish_naming_customs"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "Many places have no street name and no number. People describe the way from something that everybody knows: 150 metres south of the school, orange house.",
+      "source": "https://ticotimes.net/2021/11/07/what-does-a-street-address-look-like-in-costa-rica"
+    },
+    {
+      "say": "A hundred metres often just means one block, and fifty means half a block.",
+      "source": "https://ticotimes.net/2021/11/07/what-does-a-street-address-look-like-in-costa-rica"
+    },
+    {
+      "say": "Under that come three levels: province, canton and district, as in Heredia, San Rafael, San Rafael.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/criEn.pdf"
+    },
+    {
+      "say": "Postal codes came in 2007 and have five digits. The first one is the province.",
+      "source": "https://ticotimes.net/2021/11/07/what-does-a-street-address-look-like-in-costa-rica"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "Código postal",
+    "pattern": "\\d{5}",
+    "examples": [
+      "40501",
+      "10201"
+    ],
+    "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/criEn.pdf"
+  },
+  "region": {
+    "called": "Provincia"
+  },
+  "written": {
+    "date": "31/12/2026"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

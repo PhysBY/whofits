@@ -1,0 +1,49 @@
+{
+  "name": "María Fernanda Vargas Solano",
+  "about": "Many homes in Costa Rica have no street name and no number. Her address is a description: opposite the sports field, the blue house with the black gate. The driver finds it.",
+  "parts": {
+    "given-name": "María Fernanda",
+    "family-name": "Vargas Solano"
+  },
+  "call": {
+    "polite": "doña María Fernanda",
+    "friendly": "Mafer",
+    "uses": "given",
+    "sort": "Vargas Solano, María Fernanda"
+  },
+  "envelope": [
+    "María Fernanda Vargas Solano",
+    "Frente a la plaza de deportes, casa azul con portón negro",
+    "Heredia, San Rafael, San Rafael",
+    "40501"
+  ],
+  "address": {
+    "address-line1": "Frente a la plaza de deportes, casa azul con portón negro",
+    "address-level3": "San Rafael",
+    "address-level2": "San Rafael",
+    "address-level1": "Heredia",
+    "postal-code": "40501"
+  },
+  "phone": {
+    "written": "8312 3456",
+    "world": "+506 8312 3456"
+  },
+  "born": {
+    "date": "1989-02-04",
+    "written": "04/02/1989"
+  },
+  "trips": {
+    "house-number-required": "There is no number on the house, and no name on the street.",
+    "thirty-five-letters-for-an-address": "The part that gets cut off is the one that says which house.",
+    "ten-digit-phone": "Numbers in Costa Rica have eight digits."
+  },
+  "sources": [
+    "https://ticotimes.net/2021/11/07/what-does-a-street-address-look-like-in-costa-rica",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/criEn.pdf",
+    "https://en.wikipedia.org/wiki/Spanish_naming_customs"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

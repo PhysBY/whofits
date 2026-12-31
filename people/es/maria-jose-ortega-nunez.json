@@ -1,0 +1,48 @@
+{
+  "name": "María José Ortega Núñez",
+  "about": "María José is one first name, not a first and a middle name. Ortega comes from one parent and Núñez from the other. She is señora Ortega, never señora Núñez.",
+  "parts": {
+    "given-name": "María José",
+    "family-name": "Ortega Núñez"
+  },
+  "call": {
+    "polite": "señora Ortega",
+    "friendly": "María José",
+    "uses": "family",
+    "sort": "Ortega Núñez, María José"
+  },
+  "envelope": [
+    "María José Ortega Núñez",
+    "Calle Mayor 999, 3.º B",
+    "45012 TOLEDO"
+  ],
+  "address": {
+    "address-line1": "Calle Mayor 999, 3.º B",
+    "address-level2": "Toledo",
+    "address-level1": "Toledo",
+    "postal-code": "45012"
+  },
+  "phone": {
+    "written": "612 34 56 78",
+    "world": "+34 612 34 56 78"
+  },
+  "born": {
+    "date": "1983-07-10",
+    "written": "10/07/1983"
+  },
+  "trips": {
+    "last-word-is-the-last-name": "This takes away the first last name, the one that people call her by.",
+    "first-word-is-the-first-name": "María is half of her first name. In Spain so many women are called María something that it says very little.",
+    "english-letters-only": "The ñ is a letter of its own in Spanish, not an n with a decoration.",
+    "twenty-letters-at-most": "Four names need more room than two."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Spanish_naming_customs",
+    "https://www.w3.org/International/questions/qa-personal-names",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/espEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

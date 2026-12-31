@@ -1,0 +1,48 @@
+{
+  "name": "Þórunn Björnsdóttir",
+  "about": "Björnsdóttir isn't a family name. It says that her father is called Björn. Her brother is Björnsson, and everybody from the bank to the president calls her Þórunn.",
+  "parts": {
+    "given-name": "Þórunn",
+    "family-name": "Björnsdóttir"
+  },
+  "call": {
+    "polite": "Þórunn",
+    "friendly": "Þórunn",
+    "uses": "given",
+    "sort": "Þórunn Björnsdóttir"
+  },
+  "envelope": [
+    "Þórunn Björnsdóttir",
+    "Birkigötu 5",
+    "220 HAFNARFJÖRÐUR"
+  ],
+  "address": {
+    "address-line1": "Birkigata 5",
+    "address-level2": "Hafnarfjörður",
+    "postal-code": "220"
+  },
+  "phone": {
+    "written": "611 1234",
+    "world": "+354 611 1234"
+  },
+  "born": {
+    "date": "1987-05-12",
+    "written": "12.5.1987"
+  },
+  "trips": {
+    "dear-last-name": "Ms. Björnsdóttir means Ms. Daughter-of-Björn. Nobody in Iceland would write that on a letter.",
+    "five-digit-postcode": "Icelandic codes have three digits.",
+    "ten-digit-phone": "Phone numbers in Iceland have seven digits, without an area code.",
+    "throw-away-accents": "Her name starts with Þ. Take it away and she is called runn.",
+    "sort-by-first-letter": "Icelandic phone books go by first name. Look for her under Þ, not under B."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Icelandic_name",
+    "https://www.w3.org/International/questions/qa-personal-names",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/islEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

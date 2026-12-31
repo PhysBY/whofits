@@ -1,0 +1,55 @@
+{
+  "names": [
+    {
+      "say": "The family name comes first and the own name last. In between stands a middle name like Thị or Văn.",
+      "source": "https://en.wikipedia.org/wiki/Vietnamese_name"
+    },
+    {
+      "say": "People are called by the last word, also politely.",
+      "source": "https://en.wikipedia.org/wiki/Vietnamese_name"
+    },
+    {
+      "say": "Nguyễn is the family name of nearly a third of the country, so it doesn't tell people apart.",
+      "source": "https://en.wikipedia.org/wiki/Vietnamese_name"
+    },
+    {
+      "say": "The marks on the letters change the word. Đoàn and Doãn are two names, and without marks both are Doan.",
+      "source": "https://en.wikipedia.org/wiki/Vietnamese_name"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "In July 2025 the districts were abolished and 63 provinces became 34. An address now goes from the ward straight to the province or city, and old lists are wrong.",
+      "source": "https://en.wikipedia.org/wiki/2025_Vietnamese_administrative_reform"
+    },
+    {
+      "say": "Postal codes have five digits since 2017. Many lists still have the old six.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/vnmEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "Mã bưu chính",
+    "examples": [
+      "11517",
+      "47816"
+    ]
+  },
+  "region": {
+    "called": "Tỉnh / thành phố",
+    "needed": false
+  },
+  "written": {
+    "date": "31/12/2026",
+    "number": "1.234.567,89"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

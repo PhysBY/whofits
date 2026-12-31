@@ -1,0 +1,45 @@
+{
+  "name": "Szabó Péterné",
+  "about": "She took her husband's whole name when they married, which was the custom for a long time: Szabó Péter became Szabó Péterné, the wife of Péter Szabó. The name she was born with isn't in it anywhere.",
+  "parts": {
+    "given-name": "Péterné",
+    "family-name": "Szabó"
+  },
+  "call": {
+    "polite": "Szabó Péterné",
+    "uses": "full",
+    "sort": "Szabó Péterné"
+  },
+  "envelope": [
+    "Szabó Péterné",
+    "DABAS",
+    "Kossuth tér 999.",
+    "2380"
+  ],
+  "address": {
+    "address-line1": "Kossuth tér 999.",
+    "address-level2": "Dabas",
+    "postal-code": "2380"
+  },
+  "phone": {
+    "written": "06 20 123 4567",
+    "world": "+36 20 123 4567"
+  },
+  "born": {
+    "date": "1949-10-02",
+    "written": "1949. 10. 02."
+  },
+  "trips": {
+    "dear-last-name": "She is not Ms. Szabó. Her name says it already: the wife of Péter Szabó.",
+    "first-name-comes-first": "Turned around, the name stops meaning anything.",
+    "state-required": "Hungary has counties, but they don't belong in an address."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hungarian_names",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/hunEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

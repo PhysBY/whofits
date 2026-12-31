@@ -1,0 +1,54 @@
+{
+  "names": [
+    {
+      "say": "The family name comes first, and it nearly always has one syllable. Nearly half of all people are called Kim, Lee or Park.",
+      "source": "https://en.wikipedia.org/wiki/Korean_name"
+    },
+    {
+      "say": "The two syllables of a first name belong together. In English letters it can be Gildong, Gil-dong or Gil Dong, and none of them has a middle name.",
+      "source": "https://en.wikipedia.org/wiki/Korean_name"
+    },
+    {
+      "say": "Calling an adult by the family name alone is rude. Use the full name with a polite ending.",
+      "source": "https://en.wikipedia.org/wiki/Korean_name"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "Since 2011 addresses have a road and a number: 24, Songnim-ro, Dong-gu. Older ones go by the piece of land, and you may still get both.",
+      "source": "https://en.wikipedia.org/wiki/Addresses_in_South_Korea"
+    },
+    {
+      "say": "Since August 2015 the postal code has five digits. Before that it was six with a dash, and rules copied from old lists still want those.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/korEn.pdf"
+    },
+    {
+      "say": "In flats, 101-dong 103-ho means building 101, flat 103.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/korEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The year comes first: 2026. 12. 31. or 2026-12-31.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "우편번호",
+    "examples": [
+      "03127",
+      "22554"
+    ]
+  },
+  "region": {
+    "called": "시/도"
+  },
+  "written": {
+    "date": "2026. 12. 31.",
+    "money": "25,000원"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

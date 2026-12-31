@@ -1,0 +1,50 @@
+{
+  "names": [
+    {
+      "say": "There are no family names. All the words of a name belong to that one person, and they say nothing about the parents.",
+      "source": "https://en.wikipedia.org/wiki/Burmese_names"
+    },
+    {
+      "say": "A polite word goes in front of the full name: U for older men, Daw for older women, Ko and Ma for younger people.",
+      "source": "https://en.wikipedia.org/wiki/Burmese_names"
+    },
+    {
+      "say": "Husband and wife usually have completely different names, so don't take the last words for a family name.",
+      "source": "https://en.wikipedia.org/wiki/Burmese_names"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "The quarter or village and the township are part of the address: Sa Quarter, Pyigyitagon Township.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/mmrEn.pdf"
+    },
+    {
+      "say": "The postal code now has seven digits, behind the township and a comma.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/mmrEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first in the calendar that your phone uses. In the Burmese calendar the year does.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "pattern": "\\d{7}",
+    "examples": [
+      "0505001",
+      "1118001"
+    ],
+    "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/mmrEn.pdf"
+  },
+  "region": {
+    "called": "State or region"
+  },
+  "written": {
+    "date": "31/12/2026"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Kiss Eszter",
+  "about": "Hungarians put the family name first, like people in China, Japan and Korea, and unlike the rest of Europe. Kiss is one of the most ordinary last names there. It means small.",
+  "parts": {
+    "given-name": "Eszter",
+    "family-name": "Kiss"
+  },
+  "call": {
+    "polite": "Kiss Eszter",
+    "friendly": "Eszter",
+    "uses": "full",
+    "sort": "Kiss Eszter"
+  },
+  "envelope": [
+    "Kiss Eszter",
+    "BUDAPEST",
+    "Példa utca 5. 3. em. 4. ajtó",
+    "1037"
+  ],
+  "address": {
+    "address-line1": "Példa utca 5. 3. em. 4. ajtó",
+    "address-level2": "Budapest",
+    "postal-code": "1037"
+  },
+  "phone": {
+    "written": "06 20 123 4567",
+    "world": "+36 20 123 4567"
+  },
+  "born": {
+    "date": "1991-05-04",
+    "written": "1991. 05. 04."
+  },
+  "trips": {
+    "first-name-comes-first": "On everything she signs at home she is Kiss Eszter.",
+    "first-word-is-the-first-name": "This writes \"Hi Kiss\" to her, which is funny exactly once.",
+    "five-digit-postcode": "Hungarian codes have four digits, and they go on the last line, below the street."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hungarian_names",
+    "https://www.posta.hu/static/internet/download/EN_Helyes_cimzes_2021_01_HU-EN_ACC_HU-EN.pdf",
+    "https://en.wikipedia.org/wiki/Date_and_time_notation_in_Hungary"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

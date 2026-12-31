@@ -1,0 +1,54 @@
+{
+  "name": "อัญชลี วงศ์สุวรรณรัตนานนท์",
+  "latin": "Anchalee Wongsuwanrattananon",
+  "about": "Last names came to Thailand in 1913, and by law every family had to pick one that nobody else had. That is why so many are long. In daily life they hardly matter: she is Khun Anchalee to everybody.",
+  "parts": {
+    "given-name": "Anchalee",
+    "family-name": "Wongsuwanrattananon"
+  },
+  "own": {
+    "given-name": "อัญชลี",
+    "family-name": "วงศ์สุวรรณรัตนานนท์"
+  },
+  "call": {
+    "polite": "Khun Anchalee",
+    "friendly": "Anchalee",
+    "uses": "given",
+    "sort": "Anchalee Wongsuwanrattananon"
+  },
+  "envelope": [
+    "อัญชลี วงศ์สุวรรณรัตนานนท์",
+    "999 ถนนรังสิต-นครนายก",
+    "ตำบลประชาธิปัตย์ อำเภอธัญบุรี",
+    "ปทุมธานี 12130"
+  ],
+  "address": {
+    "address-line1": "999 Rangsit-Nakhon Nayok Road",
+    "address-line2": "Prachathipat",
+    "address-level2": "Thanyaburi",
+    "address-level1": "Pathum Thani",
+    "postal-code": "12130"
+  },
+  "phone": {
+    "written": "081 234 5678",
+    "world": "+66 81 234 5678"
+  },
+  "born": {
+    "date": "1990-11-02",
+    "written": "02/11/2533",
+    "note": "The year is counted from the time of the Buddha. 2533 is 1990."
+  },
+  "trips": {
+    "twenty-letters-at-most": "Her ticket would say Anchalee Wongsuwanrat, and the passport would not.",
+    "dear-last-name": "Even the prime minister is called by first name."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Thai_name",
+    "https://en.wikipedia.org/wiki/Thai_solar_calendar",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/thaEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

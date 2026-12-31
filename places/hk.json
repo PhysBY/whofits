@@ -1,0 +1,40 @@
+{
+  "names": [
+    {
+      "say": "Many people have an English first name beside their Cantonese one, and about a quarter have it in their legal name. All three orders exist: Peter Kuo Chi-yung, Kuo Chi Yung Peter, and Peter Kuo.",
+      "source": "https://en.wikipedia.org/wiki/Hong_Kong_name"
+    },
+    {
+      "say": "A married woman may put her husband's family name in front of her own: Carrie Lam Cheng Yuet-ngor.",
+      "source": "https://en.wikipedia.org/wiki/Hong_Kong_name"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "There are no postal codes. The post office tells people to leave the box empty, or to type 000 when a foreign form insists.",
+      "source": "https://en.wikipedia.org/wiki/Postal_codes_in_Hong_Kong"
+    },
+    {
+      "say": "The flat and the floor come first: Flat 25, 12/F. Then come the building, the street and the district.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/hkgEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first in English. In Chinese the year does.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": null,
+  "region": {
+    "called": "Area",
+    "needed": false
+  },
+  "written": {
+    "date": "31/12/2026"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

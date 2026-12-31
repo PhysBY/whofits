@@ -1,0 +1,10 @@
+{
+  "name": "whofits",
+  "version": "0.1.0",
+  "description": "Try forms, greetings, lists and dates with people from around the world before you ship them.",
+  "author": { "name": "matrixlolz", "url": "https://github.com/matrixlolz" },
+  "homepage": "https://matrixlolz.github.io/whofits/",
+  "repository": "https://github.com/matrixlolz/whofits",
+  "license": "MIT",
+  "keywords": ["i18n", "forms", "validation", "names", "addresses", "test-data"]
+}

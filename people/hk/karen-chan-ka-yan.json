@@ -1,0 +1,56 @@
+{
+  "name": "陳嘉欣",
+  "latin": "Karen Chan Ka Yan",
+  "about": "Many people in Hong Kong have an English first name and a Cantonese one. The family name stands in the middle: Karen, Chan, Ka Yan. There are no postal codes.",
+  "parts": {
+    "given-name": "Karen",
+    "additional-name": "Ka Yan",
+    "family-name": "Chan"
+  },
+  "own": {
+    "given-name": "嘉欣",
+    "family-name": "陳"
+  },
+  "call": {
+    "polite": "陳小姐 (Miss Chan)",
+    "friendly": "Karen",
+    "uses": "family",
+    "sort": "Chan Ka Yan, Karen"
+  },
+  "envelope": [
+    "Miss CHAN Ka Yan Karen",
+    "Flat 25, 12/F",
+    "Jasmine Court",
+    "999 Lotus Road",
+    "WAN CHAI",
+    "HONG KONG"
+  ],
+  "address": {
+    "address-line1": "Flat 25, 12/F, Jasmine Court",
+    "address-line2": "999 Lotus Road",
+    "address-level2": "Wan Chai",
+    "address-level1": "Hong Kong Island"
+  },
+  "phone": {
+    "written": "5123 4567",
+    "world": "+852 5123 4567"
+  },
+  "born": {
+    "date": "1997-08-03",
+    "written": "03/08/1997"
+  },
+  "trips": {
+    "postcode-required": "The post office itself tells people to leave this empty or to type 000.",
+    "last-word-is-the-last-name": "Yan is half of her Cantonese first name.",
+    "ten-digit-phone": "Numbers in Hong Kong have eight digits."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hong_Kong_name",
+    "https://en.wikipedia.org/wiki/Postal_codes_in_Hong_Kong",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/hkgEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

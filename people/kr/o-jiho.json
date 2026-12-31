@@ -1,0 +1,56 @@
+{
+  "name": "오지호",
+  "latin": "O Jiho",
+  "about": "오 is a last name that more than 760,000 people in South Korea share. In English letters it is O. Many write Oh instead, only because forms and offices don't believe the single letter.",
+  "parts": {
+    "given-name": "Jiho",
+    "family-name": "O"
+  },
+  "own": {
+    "given-name": "지호",
+    "family-name": "오",
+    "address-line1": "율곡로 999, 103동 1204호",
+    "address-level1": "서울특별시",
+    "address-level2": "종로구"
+  },
+  "call": {
+    "polite": "오지호 님",
+    "friendly": "지호",
+    "uses": "full",
+    "sort": "오지호"
+  },
+  "envelope": [
+    "서울특별시 종로구 율곡로 999, 103동 1204호",
+    "오지호 귀하",
+    "03127"
+  ],
+  "address": {
+    "address-line1": "103-dong 1204-ho, 999 Yulgok-ro",
+    "address-level2": "Jongno-gu",
+    "address-level1": "Seoul",
+    "postal-code": "03127"
+  },
+  "phone": {
+    "written": "010-2000-0000",
+    "world": "+82 10 2000 0000"
+  },
+  "born": {
+    "date": "1999-12-11",
+    "written": "1999. 12. 11."
+  },
+  "trips": {
+    "two-letters-at-least": "The name is complete. One letter is all it has.",
+    "dear-last-name": "In Korea it is rude to call an adult by the last name alone. The full name with a polite ending is right.",
+    "first-name-comes-first": "Family name first, then the rest."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oh_(surname)",
+    "https://en.wikipedia.org/wiki/Korean_name",
+    "https://en.wikipedia.org/wiki/Addresses_in_South_Korea",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/korEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

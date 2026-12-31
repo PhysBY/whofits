@@ -1,0 +1,13 @@
+{
+  "about": "Phone numbers that were set aside for films, books and examples. # stands for any digit. Where a place has none, WhoFits uses the example number from tables/places.json.",
+  "ranges": {
+    "au": { "source": "https://en.wikipedia.org/wiki/Fictitious_telephone_number", "numbers": ["+61 2 5550 ####", "+61 2 7010 ####", "+61 3 5550 ####", "+61 3 7010 ####", "+61 7 5550 ####", "+61 7 7010 ####", "+61 8 5550 ####", "+61 8 7010 ####"] },
+    "ca": { "source": "https://en.wikipedia.org/wiki/Fictitious_telephone_number", "numbers": ["+1 ### 555 01##"] },
+    "de": { "source": "https://en.wikipedia.org/wiki/Fictitious_telephone_number", "numbers": ["+49 30 23125 ###", "+49 69 90009 ###", "+49 40 66969 ###", "+49 221 4710 ###", "+49 89 99998 ###", "+49 171 39200 ##", "+49 176 040690 ##"] },
+    "fr": { "source": "https://en.wikipedia.org/wiki/Fictitious_telephone_number", "numbers": ["+33 1 99 00 ## ##", "+33 2 61 91 ## ##", "+33 3 53 01 ## ##", "+33 4 65 71 ## ##", "+33 5 36 49 ## ##", "+33 6 39 98 ## ##"] },
+    "gb": { "source": "https://www.ofcom.org.uk/phones-telecoms-and-internet/information-for-industry/numbering/numbers-for-drama", "numbers": ["+44 113 496 0###", "+44 114 496 0###", "+44 115 496 0###", "+44 116 496 0###", "+44 117 496 0###", "+44 118 496 0###", "+44 121 496 0###", "+44 131 496 0###", "+44 141 496 0###", "+44 151 496 0###", "+44 161 496 0###", "+44 191 498 0###", "+44 20 7946 0###", "+44 29 2018 0###", "+44 1632 960###", "+44 7700 900###"] },
+    "ie": { "source": "https://en.wikipedia.org/wiki/Telephone_numbers_in_the_Republic_of_Ireland", "numbers": ["+353 20 91# ####"] },
+    "se": { "source": "https://en.wikipedia.org/wiki/Fictitious_telephone_number", "numbers": ["+46 70 174 06 ##", "+46 31 390 06 ##", "+46 40 628 04 ##", "+46 8 465 004 ##", "+46 980 319 2##"] },
+    "us": { "source": "https://en.wikipedia.org/wiki/Fictitious_telephone_number", "numbers": ["+1 ### 555 01##"] }
+  }
+}

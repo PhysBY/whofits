@@ -1,0 +1,51 @@
+{
+  "name": "Nguyễn Thị Hương",
+  "about": "About three in ten people in Vietnam are called Nguyễn, so the family name says little. It goes first, and people use the last word, also when they are polite: Ms Hương.",
+  "parts": {
+    "given-name": "Hương",
+    "additional-name": "Thị",
+    "family-name": "Nguyễn"
+  },
+  "call": {
+    "polite": "chị Hương",
+    "friendly": "Hương",
+    "uses": "given",
+    "sort": "Hương, Nguyễn Thị"
+  },
+  "envelope": [
+    "Nguyễn Thị Hương",
+    "Số 999, phố Hoa Mai",
+    "Phường Đống Đa",
+    "HÀ NỘI 11517"
+  ],
+  "address": {
+    "address-line1": "Số 999, phố Hoa Mai",
+    "address-line2": "Phường Đống Đa",
+    "address-level2": "Hà Nội",
+    "postal-code": "11517"
+  },
+  "phone": {
+    "written": "0912 345 678",
+    "world": "+84 912 345 678"
+  },
+  "born": {
+    "date": "1998-09-12",
+    "written": "12/09/1998"
+  },
+  "trips": {
+    "first-word-is-the-first-name": "\"Hi Nguyễn\" could be anybody. It is like writing \"Hi Smith\" to a friend.",
+    "dear-last-name": "Ms. Nguyễn is how a computer would say it.",
+    "first-name-comes-first": "The family name goes first.",
+    "english-letters-only": "In Vietnamese the marks change the word. Without them Hương and Hưởng look the same."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vietnamese_name",
+    "https://www.w3.org/International/questions/qa-personal-names",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/vnmEn.pdf",
+    "https://en.wikipedia.org/wiki/2025_Vietnamese_administrative_reform"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

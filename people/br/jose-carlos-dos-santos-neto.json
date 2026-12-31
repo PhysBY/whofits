@@ -1,0 +1,52 @@
+{
+  "name": "José Carlos dos Santos Neto",
+  "about": "Neto means grandson. It says that his grandfather has the same name, like Jr. does for a father. So the last word of his name is not a last name at all.",
+  "parts": {
+    "given-name": "José Carlos",
+    "family-name": "dos Santos",
+    "honorific-suffix": "Neto"
+  },
+  "call": {
+    "polite": "senhor José Carlos",
+    "friendly": "José Carlos",
+    "uses": "given",
+    "sort": "José Carlos dos Santos Neto"
+  },
+  "envelope": [
+    "José Carlos dos Santos Neto",
+    "Rua das Palmeiras, 805",
+    "Santana",
+    "GUARAPUAVA – PR",
+    "85070-200"
+  ],
+  "address": {
+    "address-line1": "Rua das Palmeiras, 805",
+    "address-line2": "Santana",
+    "address-level2": "Guarapuava",
+    "address-level1": "PR",
+    "postal-code": "85070-200"
+  },
+  "phone": {
+    "written": "(11) 96123-4567",
+    "world": "+55 11 96123 4567"
+  },
+  "born": {
+    "date": "2001-04-03",
+    "written": "03/04/2001"
+  },
+  "trips": {
+    "last-word-is-the-last-name": "Neto only says whose grandson he is. Thousands of families would end up with the same last name.",
+    "dear-last-name": "In Brazil even polite letters use the first name: senhor José Carlos.",
+    "fix-the-capitals": "The small words between names stay small: dos, da, de.",
+    "five-digit-postcode": "The CEP has eight digits. The first five only lead to the area."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Portuguese_name",
+    "https://thebrazilbusiness.com/article/how-to-address-brazilians",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/braEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

@@ -1,0 +1,60 @@
+{
+  "names": [
+    {
+      "say": "The family name comes first, and there are no middle names.",
+      "source": "https://en.wikipedia.org/wiki/Japanese_name"
+    },
+    {
+      "say": "From the characters alone nobody can be sure how a name is said. Japanese forms have a second box for the reading, mostly in katakana.",
+      "source": "https://en.wikipedia.org/wiki/Japanese_name"
+    },
+    {
+      "say": "The polite way is the family name with -san: Tanaka-san.",
+      "source": "https://www.w3.org/International/questions/qa-personal-names"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "Streets have no names in the address. Numbers lead from the area (chōme) to the block (ban) to the house (gō).",
+      "source": "https://en.wikipedia.org/wiki/Japanese_addressing_system"
+    },
+    {
+      "say": "In Japanese it goes from big to small, starting with 〒 and the code. In English letters it is turned around.",
+      "source": "https://en.wikipedia.org/wiki/Japanese_addressing_system"
+    },
+    {
+      "say": "The houses in a block aren't numbered in a row along the street, and several can share one number.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/jpnEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The year comes first: 2026年12月31日.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    },
+    {
+      "say": "Offices often ask for the year of the era. 2026 is Reiwa 8, and a birthday in 1988 is in Shōwa 63.",
+      "source": "https://en.wikipedia.org/wiki/Japanese_era_name"
+    }
+  ],
+  "postcode": {
+    "called": "郵便番号",
+    "examples": [
+      "154-0023",
+      "951-8073"
+    ]
+  },
+  "region": {
+    "called": "都道府県"
+  },
+  "written": {
+    "date": "2026/12/31",
+    "time": "13:45",
+    "number": "1,234,567.89",
+    "money": "2,500円"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

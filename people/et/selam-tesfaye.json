@@ -1,0 +1,54 @@
+{
+  "name": "ሰላም ተስፋዬ",
+  "latin": "Selam Tesfaye",
+  "about": "Tesfaye is her father's first name. Her children will have her husband's first name behind theirs. Nobody in the family shares a last name, because there is none.",
+  "parts": {
+    "given-name": "Selam",
+    "family-name": "Tesfaye"
+  },
+  "own": {
+    "given-name": "ሰላም",
+    "family-name": "ተስፋዬ"
+  },
+  "call": {
+    "polite": "W/rt Selam",
+    "friendly": "Selam",
+    "uses": "given",
+    "sort": "Selam Tesfaye"
+  },
+  "envelope": [
+    "Selam Tesfaye",
+    "Bole, Woreda 03, House No. 999",
+    "1000 ADDIS ABABA"
+  ],
+  "address": {
+    "address-line1": "Woreda 03, House No. 999",
+    "address-line2": "Bole",
+    "address-level2": "Addis Ababa",
+    "postal-code": "1000"
+  },
+  "phone": {
+    "written": "091 123 4567",
+    "world": "+251 91 123 4567"
+  },
+  "born": {
+    "date": "1994-03-07",
+    "written": "28/6/1986",
+    "note": "This is the same day in the Ethiopian calendar, which has thirteen months and is seven to eight years behind."
+  },
+  "trips": {
+    "dear-last-name": "Ms. Tesfaye is a letter to her father.",
+    "five-digit-postcode": "Ethiopian codes have four digits, and they stand in front of the town.",
+    "state-required": "Addis Ababa is a city that belongs to no state."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Habesha_name",
+    "https://www.africa.upenn.edu:443/eue_web/names.htm",
+    "https://en.wikipedia.org/wiki/Ethiopian_calendar",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/ethEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

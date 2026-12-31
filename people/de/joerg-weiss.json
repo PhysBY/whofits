@@ -1,0 +1,45 @@
+{
+  "name": "Jörg Weiß",
+  "about": "Two letters in Jörg's short name don't exist in English: ö and ß. In Germany the house number comes after the street, and it can have a letter behind it.",
+  "parts": {
+    "given-name": "Jörg",
+    "family-name": "Weiß"
+  },
+  "call": {
+    "polite": "Herr Weiß",
+    "friendly": "Jörg",
+    "uses": "family",
+    "sort": "Weiß, Jörg"
+  },
+  "envelope": [
+    "Jörg Weiß",
+    "Gartenstraße 12 a",
+    "26133 Oldenburg"
+  ],
+  "address": {
+    "address-line1": "Gartenstraße 12 a",
+    "address-level2": "Oldenburg",
+    "postal-code": "26133"
+  },
+  "phone": {
+    "written": "0171 3920042",
+    "world": "+49 171 39200 42"
+  },
+  "born": {
+    "date": "1988-09-04",
+    "written": "04.09.1988"
+  },
+  "trips": {
+    "english-letters-only": "He would have to spell his own name wrong to get in.",
+    "throw-away-accents": "Without its special letters the name turns into Jrg Wei.",
+    "state-required": "Germany has states, but nobody writes them in an address."
+  },
+  "sources": [
+    "https://www.w3.org/International/questions/qa-address-formats",
+    "https://www.deutschepost.de/de/b/briefumschlag-richtig-beschriften.html"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

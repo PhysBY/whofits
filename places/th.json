@@ -1,0 +1,49 @@
+{
+  "names": [
+    {
+      "say": "People are called by their first name, with Khun in front to be polite. The last name is for papers.",
+      "source": "https://en.wikipedia.org/wiki/Thai_name"
+    },
+    {
+      "say": "Last names became law in 1913, and no two families may have the same one. That is why many are very long.",
+      "source": "https://en.wikipedia.org/wiki/Thai_name"
+    },
+    {
+      "say": "Nearly everybody has a short nickname that has nothing to do with the real name, and uses it at work too.",
+      "source": "https://en.wikipedia.org/wiki/Thai_name"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "Under the street come the sub-district, the district and the province. In Bangkok the first two are called khwaeng and khet.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/thaEn.pdf"
+    },
+    {
+      "say": "The code has five digits.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/thaEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The year is counted from the time of the Buddha: 2026 is 2569. A form that wants a year of birth may get 2533 and call it impossible.",
+      "source": "https://en.wikipedia.org/wiki/Thai_solar_calendar"
+    }
+  ],
+  "postcode": {
+    "called": "รหัสไปรษณีย์",
+    "examples": [
+      "12130",
+      "10210"
+    ]
+  },
+  "region": {
+    "called": "จังหวัด"
+  },
+  "written": {
+    "date": "31/12/2569"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

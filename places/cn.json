@@ -1,0 +1,53 @@
+{
+  "names": [
+    {
+      "say": "The family name comes first and is nearly always one character long. The first name has one or two.",
+      "source": "https://en.wikipedia.org/wiki/Chinese_name"
+    },
+    {
+      "say": "In English letters, a first name with two characters is written as one word: Wang Xiuying. Writing Wang Xiu Ying makes it look like a middle name.",
+      "source": "https://en.wikipedia.org/wiki/Chinese_name"
+    },
+    {
+      "say": "Women keep their own family name when they marry.",
+      "source": "https://www.w3.org/International/questions/qa-personal-names"
+    },
+    {
+      "say": "Passports don't print ü. There the name 吕 is spelled LYU and not LÜ, so tickets and accounts often don't match.",
+      "source": "https://en.nia.gov.cn/n147418/n147468/c157943/content.html"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "In Chinese an address goes from big to small: province, city, district, road, number, building, room, and then the name. In English it is turned around.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/chnEn.pdf"
+    },
+    {
+      "say": "The post code has six digits.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/chnEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The year comes first. The national standard is 2026-12-31, and 2026/12/31 is common too.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "邮政编码",
+    "examples": [
+      "100004",
+      "266033"
+    ]
+  },
+  "region": {
+    "called": "省"
+  },
+  "written": {
+    "date": "2026/12/31"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

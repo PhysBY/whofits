@@ -1,0 +1,55 @@
+{
+  "name": "小林 陽",
+  "latin": "Kobayashi Yo",
+  "about": "His first name is one character. From the character alone nobody can be sure how to say it, so Japanese forms ask for the reading too. The address has no street name: numbers lead from the area to the block to the house.",
+  "parts": {
+    "given-name": "Yo",
+    "family-name": "Kobayashi"
+  },
+  "own": {
+    "given-name": "陽",
+    "family-name": "小林",
+    "reading": "コバヤシ ヨウ",
+    "address-line1": "若林9丁目99番9号",
+    "address-level1": "東京都",
+    "address-level2": "世田谷区"
+  },
+  "call": {
+    "polite": "小林さん (Kobayashi-san)",
+    "friendly": "陽さん",
+    "uses": "family",
+    "sort": "こばやし よう"
+  },
+  "envelope": [
+    "〒154-0023",
+    "東京都世田谷区若林9丁目99番9号",
+    "小林 陽 様"
+  ],
+  "address": {
+    "address-line1": "9-99-9 Wakabayashi",
+    "address-level2": "Setagaya-ku",
+    "address-level1": "Tokyo",
+    "postal-code": "154-0023"
+  },
+  "phone": {
+    "written": "090-1234-5678",
+    "world": "+81 90 1234 5678"
+  },
+  "born": {
+    "date": "1988-04-09",
+    "written": "1988年4月9日"
+  },
+  "trips": {
+    "first-name-comes-first": "Since 2020 the government writes Japanese names in English texts with the family name first as well.",
+    "five-digit-postcode": "Japanese codes have seven digits and a dash."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_name",
+    "https://en.wikipedia.org/wiki/Japanese_addressing_system",
+    "https://www.w3.org/International/questions/qa-personal-names"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

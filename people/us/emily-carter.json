@@ -1,0 +1,42 @@
+{
+  "name": "Emily Carter",
+  "about": "Most sign-up forms were made with Emily in mind: two short names, a street with a number, a state, a five-digit code. She is here to show what it looks like when nothing goes wrong.",
+  "parts": {
+    "given-name": "Emily",
+    "family-name": "Carter"
+  },
+  "call": {
+    "polite": "Ms. Carter",
+    "friendly": "Emily",
+    "uses": "family",
+    "sort": "Carter, Emily"
+  },
+  "envelope": [
+    "Emily Carter",
+    "1200 Maple Street Apt 4B",
+    "Springfield IL 62701"
+  ],
+  "address": {
+    "address-line1": "1200 Maple Street",
+    "address-line2": "Apt 4B",
+    "address-level2": "Springfield",
+    "address-level1": "IL",
+    "postal-code": "62701"
+  },
+  "phone": {
+    "written": "(217) 555-0143",
+    "world": "+1 217 555 0143"
+  },
+  "born": {
+    "date": "1990-06-14",
+    "written": "06/14/1990"
+  },
+  "trips": {},
+  "sources": [
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/usaEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

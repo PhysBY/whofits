@@ -1,0 +1,57 @@
+{
+  "name": "吕薇",
+  "latin": "Lü Wei",
+  "about": "Her whole name is two characters long. The family name goes first. In English letters it is Lü, and because passports there don't print ü, hers says LYU.",
+  "parts": {
+    "given-name": "Wei",
+    "family-name": "Lü"
+  },
+  "own": {
+    "given-name": "薇",
+    "family-name": "吕",
+    "address-line1": "桂花路999号院5号楼2单元301室",
+    "address-level1": "北京市",
+    "address-level2": "北京市",
+    "address-level3": "海淀区"
+  },
+  "call": {
+    "polite": "吕女士 (Ms Lü)",
+    "friendly": "吕薇",
+    "uses": "family",
+    "sort": "Lü Wei"
+  },
+  "envelope": [
+    "100096",
+    "北京市海淀区桂花路999号院5号楼2单元301室",
+    "吕薇 收"
+  ],
+  "address": {
+    "address-line1": "Room 301, Unit 2, Building 5, No. 999 Guihua Road",
+    "address-level3": "Haidian District",
+    "address-level2": "Beijing",
+    "address-level1": "Beijing",
+    "postal-code": "100096"
+  },
+  "phone": {
+    "written": "131 2345 6789",
+    "world": "+86 131 2345 6789"
+  },
+  "born": {
+    "date": "1993-10-08",
+    "written": "1993年10月8日"
+  },
+  "trips": {
+    "first-name-comes-first": "The family name goes first, also in English texts about people from China.",
+    "english-letters-only": "The ü makes it a different name: Lu and Lü are two families.",
+    "thirty-five-letters-for-an-address": "Room, unit, building and number come before the street name even starts."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_name",
+    "https://en.nia.gov.cn/n147418/n147468/c157943/content.html",
+    "https://www.w3.org/International/questions/qa-address-formats"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

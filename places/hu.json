@@ -1,0 +1,52 @@
+{
+  "names": [
+    {
+      "say": "The family name comes first: Kiss Eszter. Abroad, most people turn it around, so you may meet the same person with both orders.",
+      "source": "https://en.wikipedia.org/wiki/Hungarian_names"
+    },
+    {
+      "say": "A wife used to take her husband's whole name with né at the end: Szabó Péterné is the wife of Szabó Péter. Since 2004 couples have more to choose from.",
+      "source": "https://en.wikipedia.org/wiki/Hungarian_names"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "The town comes before the street, and the code goes on the last line by itself.",
+      "source": "https://www.posta.hu/static/internet/download/EN_Helyes_cimzes_2021_01_HU-EN_ACC_HU-EN.pdf"
+    },
+    {
+      "say": "Building, staircase, floor and door are short words with a dot: A ép. 2. lph. 3. em. 4. ajtó. Leave enough room for them.",
+      "source": "https://www.posta.hu/static/internet/download/EN_Helyes_cimzes_2021_01_HU-EN_ACC_HU-EN.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The year comes first, with a dot after every number: 2026. 12. 31.",
+      "source": "https://en.wikipedia.org/wiki/Date_and_time_notation_in_Hungary"
+    },
+    {
+      "say": "Half eight (fél 8) means 7:30, so write times in numbers.",
+      "source": "https://en.wikipedia.org/wiki/Date_and_time_notation_in_Hungary"
+    }
+  ],
+  "postcode": {
+    "called": "Irányítószám",
+    "examples": [
+      "1037",
+      "4024"
+    ]
+  },
+  "region": {
+    "called": "Megye",
+    "needed": false
+  },
+  "written": {
+    "date": "2026. 12. 31.",
+    "time": "13:45",
+    "number": "1 234 567,89"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

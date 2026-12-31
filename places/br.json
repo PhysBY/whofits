@@ -1,0 +1,62 @@
+{
+  "names": [
+    {
+      "say": "People have several last names, usually the mother's before the father's. The small words da, de, do and dos between them stay in small letters.",
+      "source": "https://en.wikipedia.org/wiki/Portuguese_name"
+    },
+    {
+      "say": "Filho (son), Neto (grandson) and Júnior at the end aren't last names. They say after whom somebody is named.",
+      "source": "https://en.wikipedia.org/wiki/Portuguese_name"
+    },
+    {
+      "say": "Titles go with the first name: Dona Ana, not Dona Silva.",
+      "source": "https://thebrazilbusiness.com/article/how-to-address-brazilians"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "The number comes after the street and a comma: Rua Afonso Camargo, 805. The neighbourhood has a line of its own.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/braEn.pdf"
+    },
+    {
+      "say": "The state is written with two letters behind the town: GUARAPUAVA – PR.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/braEn.pdf"
+    },
+    {
+      "say": "In Brasília there are no ordinary street names. An address is a sector, a block and a building.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/braEn.pdf"
+    }
+  ],
+  "phones": [
+    {
+      "say": "Mobile numbers have eleven digits with the area code: (11) 9nnnn-nnnn. The extra 9 in front was added from 2012 to 2016, so older rules refuse today's numbers.",
+      "source": "https://en.wikipedia.org/wiki/Telephone_numbers_in_Brazil"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first: 31/12/2026.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "CEP",
+    "examples": [
+      "85070-200",
+      "70002-900"
+    ]
+  },
+  "region": {
+    "called": "Estado"
+  },
+  "written": {
+    "date": "31/12/2026",
+    "time": "13:45",
+    "number": "1.234.567,89",
+    "money": "R$ 25,90"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

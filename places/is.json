@@ -1,0 +1,53 @@
+{
+  "names": [
+    {
+      "say": "The second name says who the father or the mother is: Björnsdóttir is Björn's daughter, Björnsson is his son. Since 2019 there is also -bur, for people who are registered as neither.",
+      "source": "https://en.wikipedia.org/wiki/Icelandic_name"
+    },
+    {
+      "say": "People are called by their first name, in formal letters too.",
+      "source": "https://en.wikipedia.org/wiki/Icelandic_name"
+    },
+    {
+      "say": "The phone book is sorted by first name.",
+      "source": "https://en.wikipedia.org/wiki/Icelandic_name"
+    },
+    {
+      "say": "Þ and ð are ordinary letters. They sound like the th in thing and in this.",
+      "source": "https://en.wikipedia.org/wiki/Icelandic_name"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "One line for the street, one for the code and the town: Tryggvagötu 5, 220 HAFNARFJÖRÐUR. On an envelope the street gets a different ending than on the sign.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/islEn.pdf"
+    },
+    {
+      "say": "Codes have three digits.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/islEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first, with dots.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "Póstnúmer",
+    "examples": [
+      "220",
+      "101"
+    ]
+  },
+  "region": {
+    "needed": false
+  },
+  "written": {
+    "date": "31.12.2026"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

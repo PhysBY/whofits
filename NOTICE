@@ -1,0 +1,14 @@
+WhoFits is under the MIT licence (see LICENSE). These parts come from others:
+
+tables/places.json is made by scripts/tables.js from three published tables:
+- Order of an address and postal codes: Google's Address Data Service, data under CC BY 4.0
+  (see https://github.com/google/libaddressinput), in the copy that google-i18n-address 3.1.1 holds.
+  https://github.com/mirumee/google-i18n-address
+- Phone codes and example numbers: Google's libphonenumber, Apache License 2.0.
+  https://github.com/google/libphonenumber
+- Names of places and languages: Unicode CLDR, Unicode License v3.
+  https://cldr.unicode.org
+We changed the format, and left out what WhoFits doesn't use.
+
+site/fonts: Barlow and Barlow Condensed by The Barlow Project Authors, SIL Open Font License 1.1.
+See site/fonts/LICENSE.txt.

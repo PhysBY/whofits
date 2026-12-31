@@ -1,0 +1,46 @@
+{
+  "name": "Suryani",
+  "about": "Suryani is her whole name. There is no last name that she forgot to type. One-word names are common in Indonesia among people born before 2022, when a new rule began to ask for two words.",
+  "parts": {
+    "given-name": "Suryani"
+  },
+  "call": {
+    "polite": "Ibu Suryani",
+    "friendly": "Suryani",
+    "uses": "given",
+    "sort": "Suryani"
+  },
+  "envelope": [
+    "Ibu Suryani",
+    "Jl. Anggur No. 999 RT 003/RW 007",
+    "Kuningan",
+    "BANDUNG 40286"
+  ],
+  "address": {
+    "address-line1": "Jl. Anggur No. 999 RT 003/RW 007",
+    "address-line2": "Kuningan",
+    "address-level2": "Bandung",
+    "postal-code": "40286"
+  },
+  "phone": {
+    "written": "0812-345-678",
+    "world": "+62 812 345 678"
+  },
+  "born": {
+    "date": "1994-03-07",
+    "written": "07-03-1994"
+  },
+  "trips": {
+    "last-name-required": "She has to invent something here: a dot, a dash, or her name a second time. Then her ticket says Suryani Suryani and doesn't match her passport.",
+    "month-first-dates": "She writes the day first, like most of the world."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indonesian_names",
+    "https://www.w3.org/International/questions/qa-personal-names",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/idnEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

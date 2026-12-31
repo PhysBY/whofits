@@ -1,0 +1,46 @@
+{
+  "name": "Sanne van den Berg",
+  "about": "In the Netherlands the small words before a last name start with a small letter when the first name stands in front of them, and the phone book ignores them: Sanne is listed under B.",
+  "parts": {
+    "given-name": "Sanne",
+    "family-name": "van den Berg"
+  },
+  "call": {
+    "polite": "mevrouw Van den Berg",
+    "friendly": "Sanne",
+    "uses": "family",
+    "sort": "Berg, Sanne van den"
+  },
+  "envelope": [
+    "Mevr. S. van den Berg",
+    "Lindelaan 5-1",
+    "6832 AM  ARNHEM"
+  ],
+  "address": {
+    "address-line1": "Lindelaan 5-1",
+    "address-level2": "Arnhem",
+    "postal-code": "6832 AM"
+  },
+  "phone": {
+    "written": "06 12345678",
+    "world": "+31 6 12345678"
+  },
+  "born": {
+    "date": "1992-12-05",
+    "written": "05-12-1992"
+  },
+  "trips": {
+    "sort-by-first-letter": "Under V she would stand between thousands of people whose names start with van, and nobody would look there.",
+    "fix-the-capitals": "Van Den Berg looks wrong to every Dutch reader.",
+    "last-word-is-the-last-name": "Van den Berg and Berg are two different families.",
+    "digits-only-postcode": "The two letters are half of the code. Without them it means a whole part of the town."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dutch_name",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/nldEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

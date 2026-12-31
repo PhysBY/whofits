@@ -1,0 +1,49 @@
+{
+  "name": "Aoife Ní Bhriain",
+  "about": "Aoife's father is Ó Briain and her brother is Ó Briain, but a daughter is Ní Bhriain. The last name has a space and an accent in it. Her address has no number, like about a third of the addresses in Ireland.",
+  "parts": {
+    "given-name": "Aoife",
+    "family-name": "Ní Bhriain"
+  },
+  "call": {
+    "polite": "Ms Ní Bhriain",
+    "friendly": "Aoife",
+    "uses": "family",
+    "sort": "Ní Bhriain, Aoife"
+  },
+  "envelope": [
+    "Aoife Ní Bhriain",
+    "Drumbeg",
+    "Castleblayney",
+    "Co. Monaghan",
+    "A65 F4E2"
+  ],
+  "address": {
+    "address-line1": "Drumbeg",
+    "address-level2": "Castleblayney",
+    "address-level1": "Co. Monaghan",
+    "postal-code": "A65 F4E2"
+  },
+  "phone": {
+    "written": "020 912 3456",
+    "world": "+353 20 912 3456"
+  },
+  "born": {
+    "date": "1996-02-01",
+    "written": "01/02/1996"
+  },
+  "trips": {
+    "house-number-required": "Drumbeg is the name of the area. The person who brings the post knows the house, and the Eircode points to it.",
+    "last-word-is-the-last-name": "Bhriain without the Ní is not a name anybody has.",
+    "digits-only-postcode": "An Eircode is letters and digits mixed."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Irish_name",
+    "https://www.gov.ie/en/department-of-culture-communications-and-sport/policy-information/eircode/",
+    "https://www.eircode.ie/what-is-eircode"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

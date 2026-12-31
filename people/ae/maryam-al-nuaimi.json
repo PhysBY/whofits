@@ -1,0 +1,53 @@
+{
+  "name": "مريم عبدالرحمن النعيمي",
+  "latin": "Maryam Abdulrahman Al Nuaimi",
+  "about": "Abdulrahman is her father's name, and it is one name: Abdul alone doesn't exist. Al Nuaimi says which tribe she belongs to. The post goes to a box, and there is no postal code in the whole country.",
+  "parts": {
+    "given-name": "Maryam",
+    "additional-name": "Abdulrahman",
+    "family-name": "Al Nuaimi"
+  },
+  "own": {
+    "given-name": "مريم",
+    "additional-name": "عبدالرحمن",
+    "family-name": "النعيمي"
+  },
+  "call": {
+    "polite": "Mrs. Maryam",
+    "friendly": "Maryam",
+    "uses": "given",
+    "sort": "Maryam Abdulrahman Al Nuaimi"
+  },
+  "envelope": [
+    "Maryam Abdulrahman Al Nuaimi",
+    "PO Box 111",
+    "DUBAI"
+  ],
+  "address": {
+    "address-line1": "PO Box 111",
+    "address-level2": "Dubai"
+  },
+  "phone": {
+    "written": "050 123 4567",
+    "world": "+971 50 123 4567"
+  },
+  "born": {
+    "date": "1990-01-08",
+    "written": "08/01/1990"
+  },
+  "trips": {
+    "postcode-required": "There is no code to give. People type 00000 to get past, and it ends up in the database.",
+    "last-word-is-the-last-name": "The Al belongs to the name.",
+    "twenty-letters-at-most": "Three names in English letters take 28 characters."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Arabic_name",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/areEn.pdf",
+    "https://designsystem.gov.ae/docs/patterns/address",
+    "https://commisceo-global.com/blog/how-should-i-address-people-in-the-middle-east"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

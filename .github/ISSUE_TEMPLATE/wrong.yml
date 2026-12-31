@@ -1,0 +1,12 @@
+name: Something is wrong about a place
+description: A fact, a name or an address isn't how people write it.
+labels: [facts]
+body:
+  - type: input
+    attributes: { label: Which place? }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What is wrong, and how is it right?, description: One example from daily life helps more than a rule. }
+    validations: { required: true }
+  - type: input
+    attributes: { label: How do you know?, placeholder: I live there, or a link }

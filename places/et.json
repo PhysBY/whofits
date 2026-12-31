@@ -1,0 +1,46 @@
+{
+  "names": [
+    {
+      "say": "There are no family names. Behind the own name stands the father's first name, and sometimes the grandfather's.",
+      "source": "https://en.wikipedia.org/wiki/Habesha_name"
+    },
+    {
+      "say": "Titles go with the first name: Ato for men, Weizero for married and Weizerit for unmarried women.",
+      "source": "https://www.africa.upenn.edu:443/eue_web/names.htm"
+    },
+    {
+      "say": "Women don't change their name when they marry, because the second name is their father's.",
+      "source": "https://en.wikipedia.org/wiki/Habesha_name"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "An address names the part of the town and the district (woreda) and then a house number. A PO box is common too.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/ethEn.pdf"
+    },
+    {
+      "say": "The code has four digits and stands in front of the town: 1000 ADDIS ABABA.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/ethEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "Ethiopia has its own calendar with thirteen months. The year number is seven or eight lower than in the calendar on your phone, and the new year starts in September.",
+      "source": "https://en.wikipedia.org/wiki/Ethiopian_calendar"
+    },
+    {
+      "say": "Most people count the hours from sunrise. One o'clock in the morning is what your phone calls 7:00, so say which clock you mean when you make an appointment.",
+      "source": "https://en.wikipedia.org/wiki/Date_and_time_notation_in_Ethiopia"
+    }
+  ],
+  "region": {
+    "needed": false
+  },
+  "written": {
+    "date": "31/12/2026"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

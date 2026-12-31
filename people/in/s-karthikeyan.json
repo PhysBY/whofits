@@ -1,0 +1,52 @@
+{
+  "name": "S. Karthikeyan",
+  "about": "In Tamil Nadu many people have no family name. The S stands for Subramanian, his father's first name, and it goes in front. When a form wants a last name, he types S, and then the form wants more letters.",
+  "parts": {
+    "given-name": "Karthikeyan",
+    "family-name": "S"
+  },
+  "call": {
+    "polite": "Mr. Karthikeyan",
+    "friendly": "Karthikeyan",
+    "uses": "given",
+    "sort": "Karthikeyan S."
+  },
+  "envelope": [
+    "S. Karthikeyan",
+    "S/o Subramanian",
+    "No. 12, Second Cross Street",
+    "Near Ganapathy Temple, Adyar",
+    "CHENNAI 600020",
+    "Tamil Nadu"
+  ],
+  "address": {
+    "address-line1": "No. 12, Second Cross Street",
+    "address-line2": "Near Ganapathy Temple, Adyar",
+    "address-level2": "Chennai",
+    "address-level1": "Tamil Nadu",
+    "postal-code": "600020"
+  },
+  "phone": {
+    "written": "081234 56789",
+    "world": "+91 81234 56789"
+  },
+  "born": {
+    "date": "1995-01-06",
+    "written": "06/01/1995"
+  },
+  "trips": {
+    "two-letters-at-least": "One letter is all there is. It is short for his father's name.",
+    "dear-last-name": "Mr. S isn't a person from a spy film. He is Mr. Karthikeyan.",
+    "first-word-is-the-first-name": "The first word is the letter for his father.",
+    "five-digit-postcode": "A PIN code has six digits."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tamil_name",
+    "https://www.w3.org/International/questions/qa-personal-names",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/indEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

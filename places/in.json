@@ -1,0 +1,57 @@
+{
+  "names": [
+    {
+      "say": "There is no single pattern. In the south many people have no family name and put their father's name in front as an initial: R. Kumaresh.",
+      "source": "https://en.wikipedia.org/wiki/Tamil_name"
+    },
+    {
+      "say": "In a passport the initial is written out and moves to the back, so R. Kumaresh becomes Kumaresh Ramaiah. The same person can have both on different papers.",
+      "source": "https://en.wikipedia.org/wiki/Tamil_name"
+    },
+    {
+      "say": "Some people have no family name at all, so don't make the box for it a must.",
+      "source": "https://www.w3.org/International/questions/qa-personal-names"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "The PIN code has six digits and stands behind or below the town.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/indEn.pdf"
+    },
+    {
+      "say": "Village addresses can also name the post office, the taluk and the district, so two lines aren't enough.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/indEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first, mostly with dashes: 31-12-2026.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "other": [
+    {
+      "say": "Big numbers are grouped by lakh and crore: 12,34,567. A lakh is a hundred thousand and a crore is ten million.",
+      "source": "https://en.wikipedia.org/wiki/Indian_numbering_system"
+    }
+  ],
+  "postcode": {
+    "called": "PIN code",
+    "examples": [
+      "600020",
+      "110003"
+    ]
+  },
+  "region": {
+    "called": "State"
+  },
+  "written": {
+    "date": "31-12-2026",
+    "number": "12,34,567.89",
+    "money": "₹2,500"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

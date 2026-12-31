@@ -1,0 +1,50 @@
+{
+  "names": [
+    {
+      "say": "In Irish, a last name changes with the person: the daughter of Ó Dónaill is Ní Dhónaill, and his wife can be Uí Dhónaill. They are one family.",
+      "source": "https://en.wikipedia.org/wiki/Irish_name"
+    },
+    {
+      "say": "O'Connor has an apostrophe. Programs that refuse it, or turn it into O'connor, get a very common name wrong.",
+      "source": "https://alistapart.com/article/hello-my-name-is-error"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "More than a third of all addresses have no number and no name of their own. Neighbours share the same address.",
+      "source": "https://www.gov.ie/en/department-of-culture-communications-and-sport/policy-information/eircode/"
+    },
+    {
+      "say": "An Eircode like A65 F4E2 points to one single address. Codes came in 2015, and in a survey in 2019 three in ten people said they never use theirs, so don't make it a must.",
+      "source": "https://en.wikipedia.org/wiki/Postal_addresses_in_the_Republic_of_Ireland"
+    },
+    {
+      "say": "The county is written as Co. Cork. It is left out when the town has the same name.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/irlEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "Eircode",
+    "examples": [
+      "A65 F4E2",
+      "T37 F8HK"
+    ]
+  },
+  "region": {
+    "called": "County",
+    "needed": false
+  },
+  "written": {
+    "date": "31/12/2026"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

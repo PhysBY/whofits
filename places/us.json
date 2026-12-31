@@ -1,0 +1,52 @@
+{
+  "names": [
+    {
+      "say": "One first name, often a middle initial, and one last name. Forms made in the United States often expect everybody to have all three.",
+      "source": "https://www.w3.org/International/questions/qa-personal-names"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "The number comes before the street. Town, state and ZIP code share a line: SPRINGFIELD VA 22162.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/usaEn.pdf"
+    },
+    {
+      "say": "The ZIP code has five digits. Four more can follow behind a dash.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/usaEn.pdf"
+    },
+    {
+      "say": "Soldiers abroad have APO or FPO instead of a town, and AE, AP or AA instead of a state.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/usaEn.pdf"
+    },
+    {
+      "say": "In Puerto Rico an address can start with URB and the name of the housing area. It belongs there.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/usaEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The month comes first: 12/31/2026. Hardly any other country does this.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "ZIP code",
+    "examples": [
+      "62701",
+      "22162-1010"
+    ]
+  },
+  "region": {
+    "called": "State"
+  },
+  "written": {
+    "date": "12/31/2026",
+    "time": "1:45 PM",
+    "number": "1,234,567.89",
+    "money": "$25.90"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Siân Rees-Jones",
+  "about": "Siân has a circumflex on the a and a hyphen in her last name. Her cottage has a name and no number, which is normal in British villages.",
+  "parts": {
+    "given-name": "Siân",
+    "family-name": "Rees-Jones"
+  },
+  "call": {
+    "polite": "Ms Rees-Jones",
+    "friendly": "Siân",
+    "uses": "family",
+    "sort": "Rees-Jones, Siân"
+  },
+  "envelope": [
+    "Ms S Rees-Jones",
+    "Rose Cottage",
+    "Church Lane",
+    "ABINGDON",
+    "OX14 4PG"
+  ],
+  "address": {
+    "address-line1": "Rose Cottage",
+    "address-line2": "Church Lane",
+    "address-level2": "Abingdon",
+    "postal-code": "OX14 4PG"
+  },
+  "phone": {
+    "written": "01632 960143",
+    "world": "+44 1632 960143"
+  },
+  "born": {
+    "date": "1978-11-05",
+    "written": "05/11/1978"
+  },
+  "trips": {
+    "house-number-required": "The house is called Rose Cottage. That is the whole first line, and the post finds it.",
+    "letters-only-names": "Both of her names break this one: one has an accent, the other a hyphen.",
+    "state-required": "British addresses stopped needing a county long ago. The town and the postcode are enough.",
+    "month-first-dates": "She writes the day first. Read the American way, 05/11 turns her November birthday into May."
+  },
+  "sources": [
+    "https://www.w3.org/International/questions/qa-address-formats",
+    "https://en.wikipedia.org/wiki/Welsh_surnames"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

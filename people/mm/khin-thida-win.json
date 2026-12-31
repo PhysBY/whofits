@@ -1,0 +1,52 @@
+{
+  "name": "ခင်သီတာဝင်း",
+  "latin": "Khin Thida Win",
+  "about": "Three words, and all three are her own first name. Her father, her mother and her husband have completely different ones. There is no family name in Myanmar at all.",
+  "parts": {
+    "given-name": "Khin Thida Win"
+  },
+  "own": {
+    "given-name": "ခင်သီတာဝင်း"
+  },
+  "call": {
+    "polite": "Daw Khin Thida Win",
+    "friendly": "Ma Khin Thida",
+    "uses": "full",
+    "sort": "Khin Thida Win"
+  },
+  "envelope": [
+    "Daw Khin Thida Win",
+    "No. 999, Aye Myittar Street",
+    "Sa Quarter",
+    "Pyigyitagon Township, 0505001",
+    "Mandalay"
+  ],
+  "address": {
+    "address-line1": "No. 999, Aye Myittar Street",
+    "address-line2": "Sa Quarter",
+    "address-level2": "Pyigyitagon Township",
+    "address-level1": "Mandalay",
+    "postal-code": "0505001"
+  },
+  "phone": {
+    "written": "09 212 3456",
+    "world": "+95 9 212 3456"
+  },
+  "born": {
+    "date": "1982-11-06",
+    "written": "06/11/1982"
+  },
+  "trips": {
+    "last-name-required": "Win is not her family's name. If she types it as her last name, half of her first name is gone.",
+    "last-word-is-the-last-name": "Win is one of the most common words in names there, and nobody is called Ms. Win.",
+    "five-digit-postcode": "The code has seven digits today, and it starts with a zero."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Burmese_names",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/mmrEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

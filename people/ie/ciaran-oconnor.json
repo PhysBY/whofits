@@ -1,0 +1,46 @@
+{
+  "name": "Ciarán O'Connor",
+  "about": "The apostrophe in O'Connor is part of the name. Forms refuse it, databases double it, and programs that fix capital letters turn him into O'connor.",
+  "parts": {
+    "given-name": "Ciarán",
+    "family-name": "O'Connor"
+  },
+  "call": {
+    "polite": "Mr O'Connor",
+    "friendly": "Ciarán",
+    "uses": "family",
+    "sort": "O'Connor, Ciarán"
+  },
+  "envelope": [
+    "Ciarán O'Connor",
+    "21 Stonewall Drive",
+    "Dublin 24",
+    "A65 F4E2"
+  ],
+  "address": {
+    "address-line1": "21 Stonewall Drive",
+    "address-level2": "Dublin 24",
+    "postal-code": "A65 F4E2"
+  },
+  "phone": {
+    "written": "020 913 7788",
+    "world": "+353 20 913 7788"
+  },
+  "born": {
+    "date": "1985-08-09",
+    "written": "09/08/1985"
+  },
+  "trips": {
+    "letters-only-names": "The apostrophe isn't a mistake he made while typing.",
+    "fix-the-capitals": "The C after the apostrophe is a capital. A program that lowers it spells his name wrong on every letter.",
+    "state-required": "Dublin 24 is the town and the district. There is no state to choose."
+  },
+  "sources": [
+    "https://alistapart.com/article/hello-my-name-is-error",
+    "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/irlEn.pdf"
+  ],
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

@@ -1,0 +1,53 @@
+{
+  "names": [
+    {
+      "say": "Names can have ä, ö, ü and ß. They are letters, not decoration: Weiß and Weiss are two different last names.",
+      "source": "https://en.wikipedia.org/wiki/German_name"
+    },
+    {
+      "say": "Dr. can stand in the passport, but it is not part of the legal name. Many people still expect it on letters.",
+      "source": "https://en.wikipedia.org/wiki/German_name"
+    },
+    {
+      "say": "Somebody with several first names is called by one of them, and that isn't always the first.",
+      "source": "https://en.wikipedia.org/wiki/German_name"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "The house number comes after the street: Wacholderweg 52a. The code stands in front of the town.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/deuEn.pdf"
+    },
+    {
+      "say": "No D- in front of the code. The post says that it slows the letter down.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/deuEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "Day, month and year are separated by dots: 31.12.2026.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "PLZ",
+    "examples": [
+      "26133",
+      "10115"
+    ]
+  },
+  "region": {
+    "called": "Bundesland",
+    "needed": false
+  },
+  "written": {
+    "date": "31.12.2026",
+    "time": "13:45",
+    "number": "1.234.567,89",
+    "money": "25,90 €"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}

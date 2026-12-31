@@ -1,0 +1,53 @@
+{
+  "names": [
+    {
+      "say": "Don't ask for a middle initial. Middle names exist, but writing them as one letter is seen as American.",
+      "source": "https://www.w3.org/International/questions/qa-personal-names"
+    },
+    {
+      "say": "Last names in two halves are common in Wales. Some have a hyphen, like Griffith-Jones, and some don't.",
+      "source": "https://en.wikipedia.org/wiki/Welsh_surnames"
+    }
+  ],
+  "addresses": [
+    {
+      "say": "A house can have a name and no number: Trelissick House, Feock, Cornwall.",
+      "source": "https://www.w3.org/International/questions/qa-address-formats"
+    },
+    {
+      "say": "The county isn't needed any more when the town and the postcode are there.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/gbrEn.pdf"
+    },
+    {
+      "say": "A postcode has five to seven letters and digits, with a space before the last three. People also type it in small letters and without the space.",
+      "source": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/gbrEn.pdf"
+    }
+  ],
+  "dates": [
+    {
+      "say": "The day comes first: 31/12/2026.",
+      "source": "https://en.wikipedia.org/wiki/List_of_date_formats_by_country"
+    }
+  ],
+  "postcode": {
+    "called": "Postcode",
+    "examples": [
+      "EC1Y 8SY",
+      "OX14 4PG"
+    ]
+  },
+  "region": {
+    "called": "County",
+    "needed": false
+  },
+  "written": {
+    "date": "31/12/2026",
+    "time": "13:45",
+    "number": "1,234,567.89",
+    "money": "£25.90"
+  },
+  "by": [
+    "matrixlolz"
+  ],
+  "locals": []
+}
