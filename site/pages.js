@@ -148,7 +148,7 @@ ${album(up)}
       title: `${place.name}: address, name, phone and date format | WhoFits`,
       description: `How to write names, addresses, phone numbers and dates in ${place.name}. ${place.noPostcode ? 'No postal codes.' : place.postcode ? `Postal codes look like ${place.postcode.examples[0]}.` : ''} ${place.phone ? `Phone code ${place.phone.code}.` : ''} Dates look like ${place.written?.date ?? computer.date}. For people who make forms.`.replace(/\s+/g, ' '),
       body: (up) => `<section class="band"><div class="in stack">
-<div class="row" style="gap:24px;flex-wrap:nowrap;align-items:flex-start">${stamp(place, true)}<div class="stack"><h1>How names, addresses and phone numbers are written in ${esc(place.name)}</h1>
+<div class="row head">${stamp(place, true)}<div class="stack"><h1>How names, addresses and phone numbers are written in ${esc(place.name)}</h1>
 <p class="soft">${told ? `Written by ${list([...new Set([...place.by, ...mine.flatMap((person) => person.by)])].map(profile))}. ${place.locals.length ? `Confirmed by people from there: ${list(place.locals.map(profile))}.` : `Nobody from ${esc(place.name)} has confirmed it yet. <a href="#you">Can you?</a>`}` : `So far this page only has what the standard tables say. <a href="#you">Are you from ${esc(place.name)}?</a>`}</p></div></div>
 <div class="cols" style="margin-top:36px"><div class="stack">
 <h2>At a glance</h2>
@@ -204,7 +204,7 @@ ${told
       description: about,
       body: (up) => `<section class="band field"><div class="in cols">
 ${envelope(person, up, { big: true, tag: 'div' })}
-<div class="stack"><h1>${esc(shown(person))}</h1><p style="font-size:20px">${esc(about)}</p><p class="soft">From <a href="${up}${place.slug}/">${esc(place.name)}</a>. Written by ${list(by.map(profile))}. ${locals.length ? `Confirmed by ${list(locals.map(profile))}, who ${locals.length > 1 ? 'are' : 'is'} from there.` : 'Not yet confirmed by somebody from there.'}</p></div>
+<div class="stack"><h1${shown(person).split(/[\s-]/).some((word) => word.length > 14) ? ' class="long"' : ''}>${esc(shown(person))}</h1><p style="font-size:20px">${esc(about)}</p><p class="soft">From <a href="${up}${place.slug}/">${esc(place.name)}</a>. Written by ${list(by.map(profile))}. ${locals.length ? `Confirmed by ${list(locals.map(profile))}, who ${locals.length > 1 ? 'are' : 'is'} from there.` : 'Not yet confirmed by somebody from there.'}</p></div>
 </div></section><div class="edge"></div>
 <section class="band"><div class="in cols"><div class="stack">
 <h2>${problems.length ? `What goes wrong with this name and address` : 'Nothing goes wrong here'}</h2>

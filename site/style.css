@@ -107,3 +107,8 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em;overflow-
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 #make fieldset+fieldset{margin-top:44px}
 details summary{cursor:pointer;padding:8px 0}
+.head { gap: 24px; flex-wrap: nowrap; align-items: flex-start }
+@media (max-width: 520px) { .head { flex-direction: column } }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0 }
+.cols > *, .head > .stack { min-width: 0 }
+h1.long { font-size: clamp(29px, 4.1vw, 44px) }
