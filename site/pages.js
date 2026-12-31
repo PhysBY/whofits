@@ -258,6 +258,7 @@ ${mistake.form ? `<div class="mock">${mistake.form.replace(/ required/g, '')}<p 
       scripts: ['album.js'],
       body: (up) => `<section class="band"><div class="in stack"><h1>${esc(item.title)}</h1><p>${item.intro}</p>
 <input class="search" type="search" id="find" placeholder="Find a place" aria-label="Find a place">
+<p class="found" id="found" role="status"></p>
 <div class="scroll"><table><thead><tr>${item.columns.map((name) => `<th scope="col">${name}</th>`).join('')}</tr></thead><tbody id="album">${item.places().map((place) => `<tr data-find="${esc(findText(place))}">${item.cells(place, up).map((text) => `<td>${text}</td>`).join('')}</tr>`).join('\n')}</tbody></table></div>
 <div class="note"><h2>Is your country right?</h2><p>Lines with a star were written by people. The others come straight from the published tables. If yours is wrong, open its page and tell us.</p></div></div></section>`
     })
